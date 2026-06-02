@@ -34,7 +34,7 @@ function Details({movies}) {
         
         <div>
             <img src={detail.img} alt={detail.name} />
-            <button>Watch Trailer</button>
+            <button onClick={()=>window.open(detail.trailer, "_blank")}>Watch Trailer</button>
             <button>Add to Watchlist</button>
             <button>Already Watched</button>
             <p>{detail.summary}</p>
