@@ -1,0 +1,32 @@
+.movieCard{
+    background-color: pink;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.movieCard:hover {
+    background-color: #f50d30;
+}
+
+.name{
+    font-size: 17px;
+    text-align: center;
+    margin-top: 0px;
+    font-weight: bold;
+}
+
+.img{
+    width: 250px;
+    height: 250px;
+    margin-top: 5px;
+    
+}
+
+.stars{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 5px;
+}
